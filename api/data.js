@@ -15,7 +15,7 @@ async function connectToDatabase() {
 export default async function handler(req, res) {
   try {
     const client = await connectToDatabase();
-    const db = client.db("your_database_name");
+     const db = client.db("gigone");
     const collection = db.collection(req.body.collection);
 
     // Basic "Find" logic to mimic the old Data API
